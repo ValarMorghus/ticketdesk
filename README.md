@@ -8,6 +8,6 @@ API de gestion de tickets techniques (projet pédagogique, données fictives).
 
 ## Prérequis
 
-- Bash, Git et Python 3.10 minimum
+- Bash, Git et Python 3.10 ou plus
 - Variable TICKETDESK_ENV définie (voir `.env.example`)
-- Contrôle du poste : `scripts/healthcheck.sh` doit afficher « poste prêt »
+- Vérifier son poste : `./scripts/healthcheck.sh` doit afficher « poste prêt »
